@@ -12,7 +12,7 @@
 [![Documentation](https://img.shields.io/readthedocs/fatqat)](https://fatqat.readthedocs.io/ko/latest/)
 [![License](https://img.shields.io/pypi/l/fatqat)](https://github.com/spaceqat/fatqat/blob/main/LICENSE)
 
-[빠른 시작 가이드](https://fatqat.readthedocs.io/ko/latest/guide/quickstart/) · [문서](https://fatqat.readthedocs.io/ko/latest/) · [튜토리얼 모음](https://fatqat.readthedocs.io/ko/latest/tutorials/)
+[빠른 시작 가이드](https://fatqat.readthedocs.io/ko/latest/guide/quickstart/) · [문서](https://fatqat.readthedocs.io/ko/latest/) · [활용 사례](https://fatqat.readthedocs.io/ko/latest/tutorials/)
 
 [English](README.md) | [简体中文](README.zh-CN.md) | 한국어
 
@@ -26,7 +26,7 @@ FatQat은 양자 프로그램을 작성하고, 컴파일하고, 실행하기 위
   준비할 수 있습니다.
 - **하드웨어 엔지니어**는 제어 신호, 커플링, 노이즈에 대한 장치의 응답을 시뮬레이션하고, 성능을
   제한하는 요인을 찾아낼 수 있습니다.
-- **학생**은 단계별 예제와 튜토리얼을 통해 첫 번째 회로부터 실제 장치의 물리까지 양자 컴퓨팅을
+- **학생**은 단계별 예제와 활용 사례를 통해 첫 번째 회로부터 실제 장치의 물리까지 양자 컴퓨팅을
   직접 실습하며 배울 수 있습니다.
 
 현재 제공되는 백엔드는 세 가지 추상화 수준을 지원합니다.
@@ -76,7 +76,7 @@ print(result.get_counts())  # '00'과 '11'만 나타납니다
   첫 번째 Program을 작성하고, 회로도로 그리고, 실행해 보십시오.
 - [사용자 가이드](https://fatqat.readthedocs.io/ko/latest/guide/):
   시뮬레이션, 하드웨어 제약, 펄스 동역학을 작업별로 소개합니다.
-- [튜토리얼 모음](https://fatqat.readthedocs.io/ko/latest/tutorials/):
+- [활용 사례](https://fatqat.readthedocs.io/ko/latest/tutorials/):
   오류 정정, 양자 시뮬레이션, 최적화, 펄스 제어 사례를 제공합니다.
 - [API 레퍼런스](https://fatqat.readthedocs.io/ko/latest/api/):
   정확한 함수 시그니처, 단위, 입력 검증 규칙을 확인하실 수 있습니다.

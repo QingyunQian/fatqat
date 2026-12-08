@@ -198,8 +198,9 @@ def _lower_reset_boundary(
 ) -> ResetStep:
     """Resolve the reset indices and condition shared by backend families.
 
-    NoiseModel admission rejects Reset-bound noise, so this boundary owns only
-    reset index and condition lowering.
+    This boundary owns only reset index and condition lowering. Simulators
+    lower any Reset-attached noise separately after the reset; pulse emulators
+    reject it.
     """
     return ResetStep(
         reset_indices=tuple(

@@ -2,9 +2,9 @@
 
 [English](CONTRIBUTING.md) | 简体中文
 
-欢迎为 fatqat 做贡献。开发环境配置和测试命令见 [README 的开发部分](README.zh-CN.md#开发)。在投入大量实现工作之前，请先与维护者讨论重要功能或架构变更。
+欢迎为 fatqat 做贡献。开发环境配置和测试命令见[代码修改与验证](#代码修改与验证)。在投入大量实现工作之前，请先与维护者讨论重要功能或架构变更。
 
-关于如何提出有用的问题、审查修改和参与贡献，请阅读 [AI 时代的贡献方式](https://fatqat.readthedocs.io/en/latest/contributing/contributing-in-the-ai-era/)（英文）。
+关于如何提出有用的问题、审查修改和参与贡献，请阅读 [AI 时代的贡献方式](https://fatqat.readthedocs.io/zh-cn/latest/contributing/contributing-in-the-ai-era/)。
 
 ## AI 工具使用政策
 
@@ -69,8 +69,8 @@ python -m pip install --editable . --group test-full --group lint
 
 ```sh
 python -m pytest
-python -m black --check --diff src tests conftest.py
-python -m pylint src/fatqat tests conftest.py
+python -m black --check --diff src tests .github/ci_tests conftest.py
+python -m pylint src/fatqat tests .github/ci_tests conftest.py
 ```
 
 新行为和错误修复应有针对性测试。测试可观察行为、公共约定和有意义的失败情形，而非私有辅助函数、内部调用顺序或数据布局。新增测试前，先检查现有测试是否已覆盖相关行为；在保证测试清晰易读的前提下，优先扩展现有测试或将其参数化，避免针对同一回归问题重复测试。随机测试应设置种子，并使用合理的数值容差。
@@ -85,11 +85,11 @@ python -m pylint src/fatqat tests conftest.py
 - `docs/mkdocs/en/api/` 中的 API 页面与公共文档字符串共同定义完整的公共约定。文档字符串应简洁，且通过 Python `help()` 阅读时仍然有用。
 - `docs/mkdocs/tutorial-sources/en/` 中的教程展示完整的可执行工作流或研究案例。Markdown 源文件是权威来源；页面、图、脚本和笔记本由其生成。
 
-行为或配置较丰富的公共类应有独立的 API 页面。先解释用户为何以及何时选择它，再介绍行为、约束和配置，提供最小示例，最后给出生成的 API 参考。共同行为只解释一次，其他页面通过链接引用。
+行为或配置较丰富的公共类应有独立的 API 页面。共同行为只解释一次，并在相关页面中链接引用。关于如何组织用户指南、API 页面和公共文档字符串，请参见 [Writing documentation](docs/mkdocs/en/development/writing-documentation.md)（英文）。
 
 ### 贡献教程
 
-请遵循[可执行教程说明](https://github.com/spaceqat/fatqat/blob/main/docs/mkdocs/README.md#add-executable-tutorials)（英文），其中说明了作为权威来源的 Markdown 源文件、必需的元数据、图表的无障碍要求、学习与可复现性要求、可执行单元格、可选的 Jupytext 转换以及生成结果。
+请遵循[可执行教程说明](docs/mkdocs/README.md#add-executable-tutorials)（英文），其中说明了作为权威来源的 Markdown 源文件、必需的元数据、图表的无障碍要求、学习与可复现性要求、可执行单元格、可选的 Jupytext 转换以及生成结果。
 
 ### 写作风格与 API 文档
 
@@ -112,4 +112,4 @@ execution_config: 可选的执行控制参数。接受以下键：
 
 ### 验证文档修改
 
-提交文档修改前，请遵循[文档构建与验证说明](https://github.com/spaceqat/fatqat/blob/main/docs/mkdocs/README.md#validate-before-submission)（英文），包括固定版本环境、将警告视为错误的构建、渲染结果检查、公共文档字符串检查、与实现核对及差异检查。
+提交文档修改前，请遵循[文档构建与验证说明](docs/mkdocs/README.md#validate-before-submission)（英文），包括固定版本环境、将警告视为错误的构建、渲染结果检查、公共文档字符串检查、与实现核对及差异检查。

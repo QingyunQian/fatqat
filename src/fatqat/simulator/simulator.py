@@ -545,8 +545,8 @@ class Simulator:
                   Merging follows program order and does not reorder gates.
                   One merged matrix spans only a few qubits. On a wider
                   register, gates on the same qubits merge best when they are
-                  adjacent: write ``RX(q0), RZ(q0), RX(q1), RZ(q1), ...``
-                  rather than ``RX(q0), RX(q1), ..., RZ(q0), RZ(q1), ...``.
+                  adjacent: write ``RX(q0), RY(q0), RX(q1), RY(q1), ...``
+                  rather than ``RX(q0), RX(q1), ..., RY(q0), RY(q1), ...``.
                   It is rejected when the run tracks atom occupancy, so
                   ``AtomArraySimulator`` always rejects it. Do not use it with
                   a custom operation that enables occupancy during the run.

@@ -60,7 +60,9 @@ signatures, members, and source docstrings are rendered from `src/fatqat` on
 every build.
 
 Add new guide and API pages to `nav` in the repository-root `mkdocs.yml`.
-Tutorial pages are discovered automatically and do not need navigation entries.
+Tutorial sources are discovered automatically for generation and gallery
+grouping, while `nav` in `mkdocs.yml` lists tutorial pages explicitly and must
+include any new tutorial for `mkdocs build --strict`.
 
 Follow the writing and public-API standards in
 [`CONTRIBUTING.md`](../../CONTRIBUTING.md#writing-style-and-api-documentation)
@@ -78,8 +80,9 @@ docs/mkdocs/tutorial-sources/en/<category>/<slug>.md
 
 The Markdown file is the source of truth. The builder discovers sources
 recursively, and the category folder controls gallery grouping. A slug must be
-unique across all categories. Tutorials in an existing category require no
-registry or navigation change.
+unique across all categories. Also add the generated page path
+(`tutorials/<slug>.md`) to `nav` in `mkdocs.yml` so `mkdocs build --strict`
+accepts it.
 
 Start from a nearby tutorial. Each source begins with YAML front matter:
 

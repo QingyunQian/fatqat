@@ -583,7 +583,7 @@ class NumbaDMEngine(_NdarrayEngine):
     """Density-matrix engine with Numba-jitted, key-driven numeric kernels.
 
     Binds Numba numerical functions to the shared Python workflow. Execution
-    runs within the selected thread scope; density-matrix fusion is unsupported.
+    runs within the selected thread scope.
 
     Both a gate and a channel apply as one super-operator pass over
     ``vec(rho)`` (module docstring). The superoperator cache is the density-matrix

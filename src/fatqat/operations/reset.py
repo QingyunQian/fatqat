@@ -12,10 +12,11 @@ from .base import Operation
 class ResetGate(Operation):
     """Reprepare one or more target subsystems in ``|0>``.
 
-    Reset is non-unitary and has no matrix. Selecting ``ops.Reset`` in
-    `fatqat.NoiseModel.add` raises `ValueError` because reset cannot carry
-    operation-scoped noise. It can be conditioned through `fatqat.Program.add`
-    when the backend supports feedforward.
+    Reset is non-unitary and has no matrix. Operation-scoped noise attached to
+    ``ops.Reset`` in `fatqat.NoiseModel.add` acts on the reset subsystems
+    after the reset on built-in simulators; pulse emulators reject it because
+    reset is instantaneous and has no pulse window. It can be conditioned
+    through `fatqat.Program.add` when the backend supports feedforward.
     For an entangled target, a statevector run samples one reset branch, while
     a density-matrix run represents the resulting mixture directly.
 

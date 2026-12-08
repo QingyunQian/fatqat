@@ -18,7 +18,7 @@ from .scheduling import SchedulingMode, _validate_schedule_mode
 class _EmulatorConfig:
     """Internal normalized schema for one public pulse-emulator run.
 
-    Each of the three public emulators accepts this schema through
+    Each public pulse emulator accepts this schema through
     ``run(execution_config={...})``.
 
     Deliberately standalone rather than derived from the matrix family's

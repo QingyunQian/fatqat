@@ -48,7 +48,10 @@ dimensions and method selection, see the [linear optics
 simulator](../simulators/linear-optics.md).
 
 Attach every supported probability-form channel above to an operation; matrix
-backends reject background channels.
+backends reject background channels. Operation-scoped finite channels (and
+[`Loss`][fatqat.noise.Loss] on [`AtomArraySimulator`][fatqat.simulator.AtomArraySimulator])
+may also attach to [`Reset`][fatqat.operations.Reset], acting on the reset
+subsystems after the reset.
 A custom [`MatrixImplementationMap`][fatqat.implementation.MatrixImplementationMap] can add a finite
 channel type or replace the rule for an existing one. It cannot override the
 rejection of built-in rate forms, background channels, or
@@ -80,9 +83,11 @@ are unsupported. Each emulator family owns its continuous-noise realizations.
 | [`Atom2LevelEmulator`][fatqat.emulator.Atom2LevelEmulator] | Background scope: qubit [`AmplitudeDamping`][fatqat.noise.AmplitudeDamping] `(rate)`, explicit [`TransitionRelaxation`][fatqat.noise.TransitionRelaxation] `(rate)`, [`PhaseDamping`][fatqat.noise.PhaseDamping] `(rate or t_phi)`, qubit [`ThermalRelaxation`][fatqat.noise.ThermalRelaxation], and [`Depolarizing`][fatqat.noise.Depolarizing] `(rate)`. | Operation-scoped continuous noise is unsupported. Readout confusion is built in and `2 x 2` only. |
 
 Each supported background declaration selects one site. Transmon
-operation-scoped noise is active only during matching pulse windows. Readout
-confusion may apply to every measurement or one operand; correlated
-multi-operand readout is not supported.
+operation-scoped noise is active only during matching pulse windows; pulse
+emulators reject noise attached to [`Reset`][fatqat.operations.Reset] because
+reset is instantaneous and has no pulse window. Readout confusion may apply to
+every measurement or one operand; correlated multi-operand readout is not
+supported.
 
 Rates use the inverse of the model's time unit. `t_phi`, `t1`, and `t2`
 use that unit directly on families that accept them. The reference

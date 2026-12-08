@@ -3,7 +3,7 @@
 English | [简体中文](CONTRIBUTING.zh-CN.md)
 
 Contributions to fatqat are welcome. Development setup and test commands are
-documented in the [README](README.md#development). Contributors should discuss
+documented in [Code changes and validation](#code-changes-and-validation). Contributors should discuss
 substantial features or architectural changes with the maintainers before
 investing in a large implementation.
 
@@ -109,8 +109,8 @@ review, run the full test and lint checks:
 
 ```sh
 python -m pytest
-python -m black --check --diff src tests conftest.py
-python -m pylint src/fatqat tests conftest.py
+python -m black --check --diff src tests .github/ci_tests conftest.py
+python -m pylint src/fatqat tests .github/ci_tests conftest.py
 ```
 
 New behavior and bug fixes should have focused tests. Test observable behavior,

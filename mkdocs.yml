@@ -229,7 +229,7 @@ nav:
           - Emulators:
               - api/emulators/index.md
               - Transmon emulator: api/pulse-emulator.md
-              - Neutral-atom emulators: api/atom-emulators.md
+              - Neutral-atom emulator: api/atom-emulators.md
           - Noise:
               - api/noise.md
               - Noise model: api/noise/model.md

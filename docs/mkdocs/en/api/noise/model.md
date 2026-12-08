@@ -70,7 +70,9 @@ available scopes.
 
 Use `operation=ops.RX` to match every `RX(...)`, regardless of angle. Passing an
 operation instance also matches its exact class. When a classical condition skips
-an operation, its attached noise is skipped too.
+an operation, its attached noise is skipped too. Noise attached to
+[`Reset`][fatqat.operations.Reset] acts on the reset subsystems after the reset
+on built-in simulators and is rejected by pulse emulators.
 
 ## Match targets
 

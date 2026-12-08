@@ -324,8 +324,10 @@ rectangular grids connect horizontal and vertical nearest neighbours.
     \qquad 0\leq t\leq T,
     $$
 
-    so \(\int_0^T g_{ij}(t)\,dt=-\pi/2\). A frame swap after the pulse gives
-    the public \(+i\) convention. The full qutrit exchange operator also couples
+    so \(\int_0^T g_{ij}(t)\,dt=-\pi/2\), which gives the public \(+i\)
+    convention under \(\exp(-iHt)\). A post-pulse frame swap keeps prior
+    virtual frames attached to the swapped excitations. The full qutrit exchange
+    operator also couples
     \(\lvert11\rangle\) to \(\lvert20\rangle\) and \(\lvert02\rangle\), so
     conditional-phase error and residual leakage remain possible.
 

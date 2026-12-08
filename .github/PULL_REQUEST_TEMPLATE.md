@@ -22,7 +22,7 @@ e.g. generating code, summarizing changes, adding examples, adding tests, refini
 - [ ] I have investigated the relevant code and confirmed that the chosen design fits the existing architecture and reuses existing functionality where possible.
 - [ ] I have added or updated tests where appropriate and run the relevant checks. I avoided duplicate coverage and unnecessary overtesting.
 - [ ] I have updated the relevant documentation, or confirmed that no changes are needed. The documentation is clear, concise, and avoids repetitive or mechanical wording.
-- [ ] I have run Black (`python -m black --check --diff src tests conftest.py`) and Pylint (`python -m pylint src/fatqat tests conftest.py`).
+- [ ] I have run Black (`python -m black --check --diff src tests .github/ci_tests conftest.py`) and Pylint (`python -m pylint src/fatqat tests .github/ci_tests conftest.py`).
 <!-- This box must be completed manually by the human contributor, not by an AI agent. -->
 - [ ] I have reviewed and understand the entire change and can explain its design and architectural fit.
 

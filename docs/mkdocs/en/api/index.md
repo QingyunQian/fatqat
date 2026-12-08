@@ -32,6 +32,7 @@ exceptions. For a complete example, see the [Quickstart](../guide/quickstart.md)
 ## Integrate and extend
 
 - [OpenQASM & Qiskit](interoperability/index.md) – Exchange circuits or run FatQat through Qiskit's backend interface.
+- [Program files](program-files.md) – Save and load programs as JSON.
 - [Matrix implementation maps](implementation.md) – Supply custom matrices and channel rules.
 
 ## Errors and stability
